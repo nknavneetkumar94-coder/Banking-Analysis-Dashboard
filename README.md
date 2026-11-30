@@ -204,6 +204,10 @@ The questions were divided into four difficulty levels.
 Developed an interactive four-page Power BI dashboard using the cleaned banking datasets.
 
 The dashboard provides insights into overall banking performance, transaction activities, merchant performance, customer segmentation, account balances, and branch-level operations.
+<img width="2468" height="1417" alt="image" src="https://github.com/user-attachments/assets/c9bb2143-63a4-48f1-9bb2-35c779b51399" />
+
+
+
 
 ### Page 1 – Executive Overview
 
@@ -236,6 +240,10 @@ Provides a high-level overview of overall banking performance.
 - Compare branch transaction values.
 - Analyze account balance distribution.
 
+<img width="2465" height="1409" alt="image" src="https://github.com/user-attachments/assets/78e66f30-79c9-429e-8124-bb17c929c037" />
+
+
+
 ### Page 2 – Transaction and Merchants Analysis
 
 Focuses on transaction activities and merchant performance.
@@ -265,6 +273,10 @@ Focuses on transaction activities and merchant performance.
 - Understand monthly merchant transaction trends.
 - Compare transaction values across merchants.
 - Evaluate average merchant transaction performance.
+
+<img width="2450" height="1397" alt="image" src="https://github.com/user-attachments/assets/ae345225-ab15-4747-80a1-bd6bc7f41ae1" />
+
+
 
 ### Page 3 – Customer & Accounts Insights
 
@@ -297,6 +309,9 @@ Focuses on customer behaviour, account distribution, customer segmentation, and 
 - Analyze yearly account growth.
 - Identify high-value customers.
 - Evaluate customer account distribution and financial activity.
+
+<img width="2451" height="1388" alt="image" src="https://github.com/user-attachments/assets/9f930f4c-dad2-4767-8c38-6f54aaa1e949" />
+
 
 ### Page 4 – Branch Performance
 
